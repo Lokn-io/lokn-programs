@@ -1,0 +1,25 @@
+{
+  "name": "lokn-programs",
+  "version": "0.1.0",
+  "description": "Lokn Solana Programs — Commerce & Staking",
+  "scripts": {
+    "test": "anchor test",
+    "build": "anchor build"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.32.1",
+    "@solana/web3.js": "^1.95.0",
+    "@solana/spl-token": "^0.4.6"
+  },
+  "devDependencies": {
+    "@types/chai": "^4.3.16",
+    "@types/mocha": "^10.0.7",
+    "anchor-bankrun": "^0.5.0",
+    "chai": "^4.4.1",
+    "mocha": "^10.7.0",
+    "solana-bankrun": "^0.4.0",
+    "spl-token-bankrun": "^0.2.6",
+    "ts-mocha": "^10.0.0",
+    "typescript": "^5.5.0"
+  }
+}
